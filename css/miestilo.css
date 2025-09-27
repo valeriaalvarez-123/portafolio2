@@ -1,0 +1,136 @@
+body {
+    background-color: beige;
+}
+
+.fondo_navbar {
+    background-color: #a2666f;
+}
+
+.titulos_tipografia {
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.color_blanco {
+    color: white;
+}
+
+#inicio {
+    background-image: url("../img/fondo1section.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+}
+
+.distancia {
+    padding-top: 15%;
+    padding-bottom: 15%;
+}
+
+.texto_centro {
+    text-align: center;
+}
+
+.titulos {
+    font-size: 40px;
+}
+
+.tamamo_parrafo {
+    font: 20px;
+}
+
+.distabcia_general {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#sobremi {
+    background-color: #ffeef2;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.padding_titulo {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.parrafo_justificado {
+    text-align: justify;
+}
+
+.padding_lado {
+    padding-right: 60px;
+}
+
+
+.lobster-two-bold {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 90px;
+}
+
+.texto_padding{
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+.card_fondo{
+    background-color: #693668;
+}
+.icono_grande{
+    font-size: 70px;
+    color: white;
+}
+
+#servicios{
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+#footer{
+    background-color: #a2666f;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#proyectos{
+    background-image: url("../img/fondodos.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+}
+
+.padding{
+    padding-top: 130px;
+    padding-bottom: 135px;
+}
+
+#Animación{
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.padding_tit{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#pac{
+    padding-top: 70px;
+    padding-bottom: 70px;
+    background-color: #a2666f;
+}
+
+#id{
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+#foto{
+    padding-top: 70px;
+    padding-bottom: 70px;
+    background-color: #693668;
+}
